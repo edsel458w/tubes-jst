@@ -1,0 +1,46 @@
+{
+  "configuration": {
+    "id": "E03",
+    "factor": "activation",
+    "description": "Leaky ReLU",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "leaky_relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  "threshold": 0.5,
+  "class_weight_applied": null,
+  "result": {
+    "id": "E03",
+    "factor": "activation",
+    "description": "Leaky ReLU",
+    "seed": 42,
+    "n_parameters": 5057,
+    "epochs_run": 14,
+    "best_epoch": 4,
+    "training_seconds": 14.92856730002677,
+    "inference_seconds": 0.23193240002729,
+    "validation_loss": 0.4183388948440552,
+    "pr_auc_keras": 0.6238301396369934,
+    "accuracy": 0.7964015151515151,
+    "precision": 0.6457399103139013,
+    "recall": 0.5142857142857142,
+    "f1": 0.5725646123260437,
+    "balanced_accuracy": 0.706240795287187,
+    "roc_auc": 0.8452434646539028,
+    "average_precision": 0.6262225892298818,
+    "tn": 697,
+    "fp": 79,
+    "fn": 136,
+    "tp": 144,
+    "model_path": "trials\\E03_seed42\\model.keras"
+  }
+}

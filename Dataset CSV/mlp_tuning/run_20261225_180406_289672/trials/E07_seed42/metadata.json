@@ -1,0 +1,46 @@
+{
+  "configuration": {
+    "id": "E07",
+    "factor": "optimizer",
+    "description": "SGD",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "sgd",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  "threshold": 0.5,
+  "class_weight_applied": null,
+  "result": {
+    "id": "E07",
+    "factor": "optimizer",
+    "description": "SGD",
+    "seed": 42,
+    "n_parameters": 5057,
+    "epochs_run": 100,
+    "best_epoch": 100,
+    "training_seconds": 79.77566970000044,
+    "inference_seconds": 0.20622809999622405,
+    "validation_loss": 0.42094022035598755,
+    "pr_auc_keras": 0.6210666298866272,
+    "accuracy": 0.8020833333333334,
+    "precision": 0.6392156862745098,
+    "recall": 0.5821428571428572,
+    "f1": 0.6093457943925233,
+    "balanced_accuracy": 0.7317930780559647,
+    "roc_auc": 0.8434163291605303,
+    "average_precision": 0.6244617680304105,
+    "tn": 684,
+    "fp": 92,
+    "fn": 117,
+    "tp": 163,
+    "model_path": "trials\\E07_seed42\\model.keras"
+  }
+}

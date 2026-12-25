@@ -1,0 +1,4 @@
+model,tn,fp,fn,tp
+E01 baseline,718,58,149,132
+E11 class weight,590,186,69,212
+Delta E11-E01,-128,128,-80,80

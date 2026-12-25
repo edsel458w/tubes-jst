@@ -1,0 +1,257 @@
+[
+  {
+    "id": "E01",
+    "factor": "baseline",
+    "description": "MLP baseline",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E02",
+    "factor": "activation",
+    "description": "Tanh",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "tanh",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E03",
+    "factor": "activation",
+    "description": "Leaky ReLU",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "leaky_relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E04",
+    "factor": "activation",
+    "description": "GELU",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "gelu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E05",
+    "factor": "optimizer",
+    "description": "AdamW",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adamw",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E06",
+    "factor": "optimizer",
+    "description": "RMSprop",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "rmsprop",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E07",
+    "factor": "optimizer",
+    "description": "SGD",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "sgd",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E08",
+    "factor": "loss",
+    "description": "Binary Focal Crossentropy",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "focal",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E09",
+    "factor": "regularization",
+    "description": "Dropout 0.2",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.2,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E10",
+    "factor": "regularization",
+    "description": "L2 0.001",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.001,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E11",
+    "factor": "imbalance",
+    "description": "Balanced class weight",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": true,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E12",
+    "factor": "hidden_units",
+    "description": "32-16",
+    "hidden_units": [
+      32,
+      16
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E13",
+    "factor": "hidden_units",
+    "description": "128-64",
+    "hidden_units": [
+      128,
+      64
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  {
+    "id": "E14",
+    "factor": "learning_rate",
+    "description": "LR 0.0001",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.0001,
+    "batch_size": 32
+  },
+  {
+    "id": "E15",
+    "factor": "batch_size",
+    "description": "Batch size 64",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 64
+  }
+]

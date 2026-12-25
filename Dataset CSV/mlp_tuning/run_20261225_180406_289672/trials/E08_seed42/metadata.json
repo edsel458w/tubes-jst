@@ -1,0 +1,46 @@
+{
+  "configuration": {
+    "id": "E08",
+    "factor": "loss",
+    "description": "Binary Focal Crossentropy",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "focal",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  "threshold": 0.5,
+  "class_weight_applied": null,
+  "result": {
+    "id": "E08",
+    "factor": "loss",
+    "description": "Binary Focal Crossentropy",
+    "seed": 42,
+    "n_parameters": 5057,
+    "epochs_run": 12,
+    "best_epoch": 2,
+    "training_seconds": 13.805373899987899,
+    "inference_seconds": 0.20569390000309795,
+    "validation_loss": 0.1097479984164238,
+    "pr_auc_keras": 0.6123048067092896,
+    "accuracy": 0.8039772727272727,
+    "precision": 0.665158371040724,
+    "recall": 0.525,
+    "f1": 0.5868263473053892,
+    "balanced_accuracy": 0.714819587628866,
+    "roc_auc": 0.8397988770250369,
+    "average_precision": 0.6140310817636758,
+    "tn": 702,
+    "fp": 74,
+    "fn": 133,
+    "tp": 147,
+    "model_path": "trials\\E08_seed42\\model.keras"
+  }
+}

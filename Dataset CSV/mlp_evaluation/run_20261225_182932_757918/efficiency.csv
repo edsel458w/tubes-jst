@@ -1,0 +1,3 @@
+model,n_parameters,best_epoch,epochs_run,training_seconds,inference_median_seconds,test_samples_per_second
+E01 baseline,5057.0,2.0,12.0,14.008989800000563,0.2527400000253692,4182.163487749868
+E11 class weight,5057.0,8.0,18.0,17.742868200002704,0.23157870001159608,4564.3230571165295

@@ -1,0 +1,46 @@
+{
+  "configuration": {
+    "id": "E04",
+    "factor": "activation",
+    "description": "GELU",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "gelu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32
+  },
+  "threshold": 0.5,
+  "class_weight_applied": null,
+  "result": {
+    "id": "E04",
+    "factor": "activation",
+    "description": "GELU",
+    "seed": 42,
+    "n_parameters": 5057,
+    "epochs_run": 13,
+    "best_epoch": 3,
+    "training_seconds": 13.841879800020251,
+    "inference_seconds": 0.2142011999967508,
+    "validation_loss": 0.41819101572036743,
+    "pr_auc_keras": 0.6251564621925354,
+    "accuracy": 0.8020833333333334,
+    "precision": 0.6698564593301436,
+    "recall": 0.5,
+    "f1": 0.5725971370143149,
+    "balanced_accuracy": 0.705541237113402,
+    "roc_auc": 0.8447924337260677,
+    "average_precision": 0.6266318328434584,
+    "tn": 707,
+    "fp": 69,
+    "fn": 140,
+    "tp": 140,
+    "model_path": "trials\\E04_seed42\\model.keras"
+  }
+}

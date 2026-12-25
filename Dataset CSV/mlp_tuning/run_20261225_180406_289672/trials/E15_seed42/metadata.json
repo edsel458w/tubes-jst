@@ -1,0 +1,46 @@
+{
+  "configuration": {
+    "id": "E15",
+    "factor": "batch_size",
+    "description": "Batch size 64",
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 64
+  },
+  "threshold": 0.5,
+  "class_weight_applied": null,
+  "result": {
+    "id": "E15",
+    "factor": "batch_size",
+    "description": "Batch size 64",
+    "seed": 42,
+    "n_parameters": 5057,
+    "epochs_run": 16,
+    "best_epoch": 6,
+    "training_seconds": 11.613397600012831,
+    "inference_seconds": 0.20959500002209097,
+    "validation_loss": 0.41974571347236633,
+    "pr_auc_keras": 0.6220247745513916,
+    "accuracy": 0.8020833333333334,
+    "precision": 0.642570281124498,
+    "recall": 0.5714285714285714,
+    "f1": 0.6049149338374291,
+    "balanced_accuracy": 0.7283689248895434,
+    "roc_auc": 0.8440514543446245,
+    "average_precision": 0.6235015062508367,
+    "tn": 687,
+    "fp": 89,
+    "fn": 120,
+    "tp": 160,
+    "model_path": "trials\\E15_seed42\\model.keras"
+  }
+}

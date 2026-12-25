@@ -1,0 +1,4 @@
+Layer,Input neuron,Output neuron,Parameter
+Hidden 1,45,64,2944
+Hidden 2,64,32,2080
+Output,32,1,33

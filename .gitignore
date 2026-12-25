@@ -1,0 +1,29 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Kredensial
+.env
+kaggle.json
+
+# Ekspor notebook (bisa dibuat ulang dari .ipynb)
+/0*.html
+
+# PDF hasil
+/hasil*.pdf
+
+# Arsip zip hasil run
+/Dataset CSV/**/*.zip
+
+# Materi kuliah (bukan karya sendiri)
+/Materi JST/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
