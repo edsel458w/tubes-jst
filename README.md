@@ -16,7 +16,7 @@ E11 mendeteksi 212 dari 281 pelanggan churn, sedangkan baseline mendeteksi 132. 
 
 Selisih F1 E11 terhadap baseline adalah +6,4 poin persentase (interval paired bootstrap 95%: 1,5 sampai 11,5).
 
-![Confusion matrix pada data test](Dataset%20CSV/mlp_evaluation/run_20261225_182932_757918/test_confusion_matrices.png)
+![Confusion matrix pada data test](Tahapan%20model%201/Dataset%20CSV/mlp_evaluation/run_20261225_182932_757918/test_confusion_matrices.png)
 
 ## Metode
 
@@ -31,14 +31,14 @@ Selisih F1 E11 terhadap baseline adalah +6,4 poin persentase (interval paired bo
 
 | Lokasi | Isi |
 |---|---|
-| `EDA_Telco_Customer_Churn.ipynb` | Eksplorasi data |
-| `02_Data_Preprocessing.ipynb` | Cleaning, split, encoding, scaling |
-| `03_MLP_Baseline.ipynb` | Training MLP baseline |
-| `04_Hyperparameter_Tuning.ipynb` | 15 eksperimen dan pemilihan model |
-| `05_Model_Evaluation.ipynb` | Evaluasi akhir pada data test |
-| `Dataset CSV/` | Dataset mentah serta artefak tiap tahap |
+| `Tahapan model 1/EDA_Telco_Customer_Churn.ipynb` | Eksplorasi data |
+| `Tahapan model 1/02_Data_Preprocessing.ipynb` | Cleaning, split, encoding, scaling |
+| `Tahapan model 1/03_MLP_Baseline.ipynb` | Training MLP baseline |
+| `Tahapan model 1/04_Hyperparameter_Tuning.ipynb` | 15 eksperimen dan pemilihan model |
+| `Tahapan model 1/05_Model_Evaluation.ipynb` | Evaluasi akhir pada data test |
+| `Tahapan model 1/Dataset CSV/` | Dataset mentah serta artefak tiap tahap |
 
-Model terpilih: `Dataset CSV/mlp_tuning/run_20261225_180406_289672/best_mlp.keras`
+Model terpilih: `Tahapan model 1/Dataset CSV/mlp_tuning/run_20261225_180406_289672/best_mlp.keras`
 
 ## Menjalankan
 
@@ -49,7 +49,7 @@ python -m pip install notebook tensorflow==2.21.0 scikit-learn==1.7.2 pandas==2.
 jupyter notebook
 ```
 
-Buka Jupyter dari folder utama proyek karena notebook memakai path relatif, lalu jalankan EDA, 02, 03, 04, dan 05 secara berurutan. Artefak setiap tahap sudah tersedia, jadi notebook 05 juga bisa langsung dijalankan.
+Buka Jupyter dari folder `Tahapan model 1` karena notebook memakai path relatif, lalu jalankan EDA, 02, 03, 04, dan 05 secara berurutan. Artefak setiap tahap sudah tersedia, jadi notebook 05 juga bisa langsung dijalankan.
 
 Notebook 05 mengharapkan E11 sebagai pemenang tuning. Jika tuning ulang menghasilkan pemenang lain, sesuaikan notebook tersebut.
 

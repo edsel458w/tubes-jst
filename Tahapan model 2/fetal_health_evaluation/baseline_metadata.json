@@ -1,0 +1,76 @@
+{
+  "dataset_source_sha256": "90bd62b95020ffa466f01a2942a79cf6b8b04cc5ac680144d705002d893f6622",
+  "dataset_splits_sha256": "8078e233a29a5f217cd276b37ad31840f33cfd2fc3d72d0a0da80170ce793bb4",
+  "features": [
+    "baseline value",
+    "accelerations",
+    "fetal_movement",
+    "uterine_contractions",
+    "light_decelerations",
+    "severe_decelerations",
+    "prolongued_decelerations",
+    "abnormal_short_term_variability",
+    "mean_value_of_short_term_variability",
+    "percentage_of_time_with_abnormal_long_term_variability",
+    "mean_value_of_long_term_variability",
+    "histogram_width",
+    "histogram_min",
+    "histogram_max",
+    "histogram_number_of_peaks",
+    "histogram_number_of_zeroes",
+    "histogram_mode",
+    "histogram_mean",
+    "histogram_median",
+    "histogram_variance",
+    "histogram_tendency"
+  ],
+  "class_names": {
+    "0": "Normal",
+    "1": "Suspect",
+    "2": "Pathological"
+  },
+  "split_sizes": {
+    "train": 1476,
+    "val": 316,
+    "test": 317
+  },
+  "config": {
+    "hidden_units": [
+      128,
+      64,
+      32
+    ],
+    "hidden_activation": "tanh",
+    "output_activation": "softmax",
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "loss": "sparse_categorical_crossentropy",
+    "batch_size": 32,
+    "max_epochs": 100,
+    "patience": 15,
+    "monitor": "val_loss",
+    "class_weight": null,
+    "seed": 42
+  },
+  "trainable_parameters": 13251,
+  "epochs_run": 56,
+  "best_epoch": 41,
+  "validation_metrics": {
+    "accuracy": 0.939873417721519,
+    "balanced_accuracy": 0.8737071350041665,
+    "precision_macro": 0.9327512254901961,
+    "recall_macro": 0.8737071350041665,
+    "f1_macro": 0.8995074183377575,
+    "f1_weighted": 0.936897023088203,
+    "log_loss": 0.16370155111899895
+  },
+  "test_evaluated": false,
+  "versions": {
+    "python": "3.10.11",
+    "tensorflow": "2.21.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2"
+  }
+}

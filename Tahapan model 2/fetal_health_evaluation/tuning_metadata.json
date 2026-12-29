@@ -1,0 +1,120 @@
+{
+  "dataset_source_sha256": "90bd62b95020ffa466f01a2942a79cf6b8b04cc5ac680144d705002d893f6622",
+  "dataset_splits_sha256": "8078e233a29a5f217cd276b37ad31840f33cfd2fc3d72d0a0da80170ce793bb4",
+  "features": [
+    "baseline value",
+    "accelerations",
+    "fetal_movement",
+    "uterine_contractions",
+    "light_decelerations",
+    "severe_decelerations",
+    "prolongued_decelerations",
+    "abnormal_short_term_variability",
+    "mean_value_of_short_term_variability",
+    "percentage_of_time_with_abnormal_long_term_variability",
+    "mean_value_of_long_term_variability",
+    "histogram_width",
+    "histogram_min",
+    "histogram_max",
+    "histogram_number_of_peaks",
+    "histogram_number_of_zeroes",
+    "histogram_mode",
+    "histogram_mean",
+    "histogram_median",
+    "histogram_variance",
+    "histogram_tendency"
+  ],
+  "class_names": {
+    "0": "Normal",
+    "1": "Suspect",
+    "2": "Pathological"
+  },
+  "split_sizes": {
+    "train": 1476,
+    "val": 316,
+    "test": 317
+  },
+  "grid": {
+    "learning_rate": [
+      0.001,
+      0.0005
+    ],
+    "weight_decay": [
+      0.0001,
+      0.001
+    ],
+    "batch_size": [
+      32,
+      64
+    ],
+    "class_weight_mode": [
+      "none",
+      "balanced"
+    ]
+  },
+  "num_trials": 16,
+  "seed": 42,
+  "max_epochs": 100,
+  "patience": 15,
+  "selection_metric": "validation_f1_macro",
+  "selection_rule": "strictly improve baseline macro F1; ties between improved trials by lower log_loss then trial order",
+  "selected_trial_id": "trial_08",
+  "selected_config": {
+    "hidden_units": [
+      128,
+      64,
+      32
+    ],
+    "hidden_activation": "tanh",
+    "output_activation": "softmax",
+    "optimizer": "AdamW",
+    "loss": "sparse_categorical_crossentropy",
+    "learning_rate": 0.001,
+    "weight_decay": 0.001,
+    "batch_size": 64,
+    "class_weight_mode": "balanced",
+    "class_weight": {
+      "0": 0.4274543874891399,
+      "1": 2.4236453201970445,
+      "2": 4.032786885245901
+    },
+    "max_epochs": 100,
+    "patience": 15,
+    "monitor": "val_loss",
+    "seed": 42
+  },
+  "best_epoch": 70,
+  "epochs_run": 85,
+  "baseline_validation_metrics": {
+    "accuracy": 0.939873417721519,
+    "balanced_accuracy": 0.8737071350041665,
+    "precision_macro": 0.9327512254901961,
+    "recall_macro": 0.8737071350041665,
+    "f1_macro": 0.8995074183377575,
+    "f1_weighted": 0.936897023088203,
+    "log_loss": 0.16370155111899895,
+    "recall_normal": 0.983739837398374,
+    "recall_suspect": 0.6744186046511628,
+    "recall_pathological": 0.9629629629629629
+  },
+  "selected_validation_metrics": {
+    "accuracy": 0.9430379746835443,
+    "balanced_accuracy": 0.9198406195948264,
+    "precision_macro": 0.912383620815457,
+    "recall_macro": 0.9198406195948264,
+    "f1_macro": 0.9154557497652763,
+    "f1_weighted": 0.9441089202483293,
+    "log_loss": 0.15725437966808092,
+    "recall_normal": 0.959349593495935,
+    "recall_suspect": 0.8372093023255814,
+    "recall_pathological": 0.9629629629629629
+  },
+  "test_evaluated": false,
+  "versions": {
+    "python": "3.10.11",
+    "tensorflow": "2.21.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2"
+  }
+}

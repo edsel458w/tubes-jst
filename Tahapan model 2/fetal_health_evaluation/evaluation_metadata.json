@@ -1,0 +1,111 @@
+{
+  "dataset_source_sha256": "90bd62b95020ffa466f01a2942a79cf6b8b04cc5ac680144d705002d893f6622",
+  "dataset_splits_sha256": "8078e233a29a5f217cd276b37ad31840f33cfd2fc3d72d0a0da80170ce793bb4",
+  "model_sha256": {
+    "baseline": "a7262821022773b68cfcb851743720533a5d90f54d660aaf1f278be6224706e9",
+    "final": "106f114906c3676c74e7f475973dccb62234a832947d29aad56f47c3dd138f19"
+  },
+  "features": [
+    "baseline value",
+    "accelerations",
+    "fetal_movement",
+    "uterine_contractions",
+    "light_decelerations",
+    "severe_decelerations",
+    "prolongued_decelerations",
+    "abnormal_short_term_variability",
+    "mean_value_of_short_term_variability",
+    "percentage_of_time_with_abnormal_long_term_variability",
+    "mean_value_of_long_term_variability",
+    "histogram_width",
+    "histogram_min",
+    "histogram_max",
+    "histogram_number_of_peaks",
+    "histogram_number_of_zeroes",
+    "histogram_mode",
+    "histogram_mean",
+    "histogram_median",
+    "histogram_variance",
+    "histogram_tendency"
+  ],
+  "class_names": {
+    "0": "Normal",
+    "1": "Suspect",
+    "2": "Pathological"
+  },
+  "split_sizes": {
+    "train": 1476,
+    "val": 316,
+    "test": 317
+  },
+  "selected_trial_id": "trial_08",
+  "final_config": {
+    "hidden_units": [
+      128,
+      64,
+      32
+    ],
+    "hidden_activation": "tanh",
+    "output_activation": "softmax",
+    "optimizer": "AdamW",
+    "loss": "sparse_categorical_crossentropy",
+    "learning_rate": 0.001,
+    "weight_decay": 0.001,
+    "batch_size": 64,
+    "class_weight_mode": "balanced",
+    "class_weight": {
+      "0": 0.4274543874891399,
+      "1": 2.4236453201970445,
+      "2": 4.032786885245901
+    },
+    "max_epochs": 100,
+    "patience": 15,
+    "monitor": "val_loss",
+    "seed": 42
+  },
+  "selection_basis": "validation_f1_macro stage 04; model locked before test evaluation",
+  "test_evaluated": true,
+  "test_class_counts": {
+    "0": 247,
+    "1": 44,
+    "2": 26
+  },
+  "test_metrics": {
+    "Baseline": {
+      "accuracy": 0.9085173501577287,
+      "balanced_accuracy": 0.7560422034106246,
+      "precision_macro": 0.8707584007039543,
+      "recall_macro": 0.7560422034106246,
+      "f1_macro": 0.8014555350832687,
+      "f1_weighted": 0.90044405712484,
+      "log_loss": 0.2874055494827943,
+      "roc_auc_ovr_macro": 0.9686186755910033,
+      "average_precision_macro": 0.8858247253321343
+    },
+    "Terpilih": {
+      "accuracy": 0.8990536277602523,
+      "balanced_accuracy": 0.791313949208686,
+      "precision_macro": 0.8141975308641975,
+      "recall_macro": 0.791313949208686,
+      "f1_macro": 0.7960366755397811,
+      "f1_weighted": 0.9011299925264304,
+      "log_loss": 0.2854469222645901,
+      "roc_auc_ovr_macro": 0.96906675045579,
+      "average_precision_macro": 0.8941249258875127
+    }
+  },
+  "paired_bootstrap": {
+    "delta_f1_macro": -0.005418859543487642,
+    "ci95_lower": -0.0660288471951629,
+    "ci95_upper": 0.05332413188557295,
+    "resamples": 1000,
+    "seed": 42
+  },
+  "versions": {
+    "python": "3.10.11",
+    "tensorflow": "2.21.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2"
+  }
+}

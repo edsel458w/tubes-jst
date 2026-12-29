@@ -7,16 +7,17 @@ venv/
 
 # Kredensial
 .env
+.env.*
 kaggle.json
 
 # Ekspor notebook (bisa dibuat ulang dari .ipynb)
-/0*.html
+/Tahapan model */**/*.html
 
 # PDF hasil
-/hasil*.pdf
+/Tahapan model */**/*.pdf
 
 # Arsip zip hasil run
-/Dataset CSV/**/*.zip
+/Tahapan model */**/*.zip
 
 # Materi kuliah (bukan karya sendiri)
 /Materi JST/
