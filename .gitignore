@@ -10,11 +10,16 @@ venv/
 .env.*
 kaggle.json
 
-# Ekspor notebook (bisa dibuat ulang dari .ipynb)
-/Tahapan model */**/*.html
+# Hanya sertakan folder Tahapan model 1 dan berkas konfigurasi proyek
+/*
+!/.gitignore
+!/README.md
+!/Tahapan model 1/
 
-# PDF hasil
-/Tahapan model */**/*.pdf
+# Ekspor di semua folder
+*.[hH][tT][mM][lL]
+*.[hH][tT][mM]
+*.[pP][dD][fF]
 
 # Arsip zip hasil run
 /Tahapan model */**/*.zip
