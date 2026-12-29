@@ -25,8 +25,8 @@
   "n_parameters": 5057,
   "epochs_run": 12,
   "best_epoch": 2,
-  "training_seconds": 14.066897200013045,
-  "validation_batch_inference_seconds": 0.22352309996495023,
+  "training_seconds": 20.255086130999985,
+  "validation_batch_inference_seconds": 0.174951281999995,
   "validation_batch_size": 1056,
   "validation_loss": 0.4190533459186554,
   "validation_pr_auc_keras": 0.621086597442627,
@@ -54,17 +54,19 @@
     "fn": 131,
     "tp": 149
   },
-  "preprocessed_npz_sha256": "a4d393f0fe1f39f000d2a10b15c996c2765a5d61fe0b6e3cc6fd076553083427",
+  "preprocessed_npz_sha256": "add93db69e182572027944e43ec502b6965d84d828fafd4115e36d337111994c",
   "dataset_sha256": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
-  "preprocessing_metadata_sha256": "19420d11871ebf05c5228c80602f5a9a07bbd3bfeee5d2e397db0c42e0a58dda",
+  "preprocessing_metadata_sha256": "bc7797dd9613500df3ce1e94bec457bd77004e8ad6aa1d01e17d0ee104d2af78",
   "versions": {
-    "tensorflow": "2.21.0",
-    "numpy": "2.2.6",
-    "pandas": "2.3.3",
-    "scikit_learn": "1.7.2",
-    "python": "3.10.11"
+    "tensorflow": "2.22.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "python": "3.13.18"
   },
-  "platform": "Windows-10-10.0.26300-SP0",
-  "gpu_devices": [],
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "gpu_devices": [
+    "/physical_device:GPU:0"
+  ],
   "test_evaluated": false
 }

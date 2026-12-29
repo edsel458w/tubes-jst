@@ -1,0 +1,77 @@
+{
+  "best_id": "E04",
+  "best_config": {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "scce",
+    "dropout": 0.2,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E04",
+    "factor": "factorial",
+    "description": "adam / scce / dropout 0.2"
+  },
+  "representative_seed": 42,
+  "seeds": [
+    42
+  ],
+  "selection_metric": "mean validation f1, then mean AP, fewer params, ID",
+  "threshold": 0.5,
+  "input_dim": 45,
+  "best_architecture": [
+    45,
+    64,
+    32,
+    2
+  ],
+  "best_n_parameters": 5090,
+  "best_epoch": 6,
+  "best_validation_metrics": {
+    "accuracy": 0.8068181818181818,
+    "precision": 0.6759259259259259,
+    "recall": 0.5214285714285715,
+    "f1": 0.5887096774193549,
+    "balanced_accuracy": 0.7156111929307806,
+    "roc_auc": 0.8420908505154638,
+    "average_precision": 0.618376349212227,
+    "tn": 706,
+    "fp": 70,
+    "fn": 134,
+    "tp": 146
+  },
+  "best_mean_validation_metrics": {
+    "accuracy": 0.8068181818181818,
+    "precision": 0.6759259259259259,
+    "recall": 0.5214285714285715,
+    "f1": 0.5887096774193549,
+    "balanced_accuracy": 0.7156111929307806,
+    "roc_auc": 0.8420908505154638,
+    "average_precision": 0.618376349212227
+  },
+  "class_weight_applied": null,
+  "max_epochs": 100,
+  "patience": 10,
+  "total_wall_seconds": 123.44595977900002,
+  "preprocessed_npz_sha256": "add93db69e182572027944e43ec502b6965d84d828fafd4115e36d337111994c",
+  "preprocessing_metadata_sha256": "bc7797dd9613500df3ce1e94bec457bd77004e8ad6aa1d01e17d0ee104d2af78",
+  "dataset_sha256": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+  "versions": {
+    "tensorflow": "2.22.0",
+    "sklearn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "python": "3.13.18"
+  },
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "gpu_devices": [
+    "/physical_device:GPU:0"
+  ],
+  "model_file": "best_mlp.keras",
+  "test_evaluated": false
+}

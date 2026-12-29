@@ -119,9 +119,9 @@
   "fit_on": "train only",
   "resampling": "none",
   "versions": {
-    "pandas": "2.3.3",
-    "numpy": "2.2.6",
-    "scikit_learn": "1.7.2",
-    "joblib": "1.5.3"
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.6.1",
+    "joblib": "1.6.0"
   }
 }

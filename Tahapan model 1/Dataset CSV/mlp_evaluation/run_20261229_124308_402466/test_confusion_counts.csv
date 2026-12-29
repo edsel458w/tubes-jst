@@ -1,0 +1,4 @@
+model,tn,fp,fn,tp
+E01 baseline,715,61,146,135
+Selected model,721,55,159,122
+Delta E11-E01,6,-6,13,-13

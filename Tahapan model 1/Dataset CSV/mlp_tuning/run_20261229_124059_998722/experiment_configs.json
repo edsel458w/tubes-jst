@@ -1,0 +1,138 @@
+[
+  {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E01",
+    "factor": "factorial",
+    "description": "adam / bce / dropout 0.0"
+  },
+  {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "bce",
+    "dropout": 0.2,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E02",
+    "factor": "factorial",
+    "description": "adam / bce / dropout 0.2"
+  },
+  {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "scce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E03",
+    "factor": "factorial",
+    "description": "adam / scce / dropout 0.0"
+  },
+  {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "adam",
+    "loss": "scce",
+    "dropout": 0.2,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E04",
+    "factor": "factorial",
+    "description": "adam / scce / dropout 0.2"
+  },
+  {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "rmsprop",
+    "loss": "bce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E05",
+    "factor": "factorial",
+    "description": "rmsprop / bce / dropout 0.0"
+  },
+  {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "rmsprop",
+    "loss": "bce",
+    "dropout": 0.2,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E06",
+    "factor": "factorial",
+    "description": "rmsprop / bce / dropout 0.2"
+  },
+  {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "rmsprop",
+    "loss": "scce",
+    "dropout": 0.0,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E07",
+    "factor": "factorial",
+    "description": "rmsprop / scce / dropout 0.0"
+  },
+  {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "rmsprop",
+    "loss": "scce",
+    "dropout": 0.2,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E08",
+    "factor": "factorial",
+    "description": "rmsprop / scce / dropout 0.2"
+  }
+]

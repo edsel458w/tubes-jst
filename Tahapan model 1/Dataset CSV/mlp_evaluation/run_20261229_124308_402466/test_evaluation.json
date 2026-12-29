@@ -1,0 +1,140 @@
+{
+  "selected_model_id": "E04",
+  "selected_seed": 42,
+  "selected_before_test": true,
+  "threshold": 0.5,
+  "primary_metric": "f1",
+  "tuning_run": "run_20261229_124059_998722",
+  "n_test": 1057,
+  "n_test_churn": 281,
+  "n_features": 45,
+  "preprocessed_npz_sha256": "add93db69e182572027944e43ec502b6965d84d828fafd4115e36d337111994c",
+  "preprocessing_metadata_sha256": "bc7797dd9613500df3ce1e94bec457bd77004e8ad6aa1d01e17d0ee104d2af78",
+  "model_sha256": {
+    "E01": "58aa0265624db1cde0436824a6ae30c607fd119d0d4fc024b6ef19d21350f81f",
+    "selected": "5391fa9719bbc05aa19c28f95a93e8161ec57649be0ee724072a9fe4119fac63"
+  },
+  "test_metrics": {
+    "E01 baseline": {
+      "accuracy": 0.804162724692526,
+      "precision": 0.6887755102040817,
+      "recall": 0.4804270462633452,
+      "f1": 0.5660377358490566,
+      "balanced_accuracy": 0.7009093994203324,
+      "specificity": 0.9213917525773195,
+      "roc_auc": 0.8434071981509337,
+      "average_precision": 0.6458195703569416,
+      "log_loss": 0.4948911793382039,
+      "tn": 715,
+      "fp": 61,
+      "fn": 146,
+      "tp": 135
+    },
+    "Selected model": {
+      "accuracy": 0.7975402081362346,
+      "precision": 0.6892655367231638,
+      "recall": 0.43416370106761565,
+      "f1": 0.5327510917030568,
+      "balanced_accuracy": 0.6816437062039109,
+      "specificity": 0.9291237113402062,
+      "roc_auc": 0.8461908867446895,
+      "average_precision": 0.6472326306806682,
+      "log_loss": 0.41719128681955076,
+      "tn": 721,
+      "fp": 55,
+      "fn": 159,
+      "tp": 122
+    },
+    "Dummy majority": {
+      "accuracy": 0.7341532639545885,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "specificity": 1.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.26584673604541154,
+      "log_loss": 9.582087608648932,
+      "tn": 776,
+      "fp": 0,
+      "fn": 281,
+      "tp": 0
+    }
+  },
+  "bootstrap_f1_delta": {
+    "observed_delta_pp": -3.32866441459998,
+    "lower_95_pp": -6.250359195402298,
+    "upper_95_pp": -0.4589196874499317,
+    "repeats": 1000,
+    "seed": 42
+  },
+  "source_training_records": {
+    "E01 baseline": {
+      "id": "E01",
+      "factor": "factorial",
+      "description": "adam / bce / dropout 0.0",
+      "seed": 42,
+      "n_parameters": 5090,
+      "epochs_run": 14,
+      "best_epoch": 4,
+      "training_seconds": 12.147930728999995,
+      "inference_seconds": 0.14506010999997443,
+      "validation_loss": 0.4210522174835205,
+      "pr_ap": 0.6230483520836678,
+      "accuracy": 0.7982954545454546,
+      "precision": 0.6475770925110133,
+      "recall": 0.525,
+      "f1": 0.5798816568047337,
+      "balanced_accuracy": 0.7109536082474227,
+      "roc_auc": 0.8431908136966128,
+      "average_precision": 0.6230483520836678,
+      "tn": 696,
+      "fp": 80,
+      "fn": 133,
+      "tp": 147
+    },
+    "Selected model": {
+      "id": "E04",
+      "factor": "factorial",
+      "description": "adam / scce / dropout 0.2",
+      "seed": 42,
+      "n_parameters": 5090,
+      "epochs_run": 16,
+      "best_epoch": 6,
+      "training_seconds": 15.629133819000003,
+      "inference_seconds": 0.2121860650000258,
+      "validation_loss": 0.4224741756916046,
+      "pr_ap": 0.618376349212227,
+      "accuracy": 0.8068181818181818,
+      "precision": 0.6759259259259259,
+      "recall": 0.5214285714285715,
+      "f1": 0.5887096774193549,
+      "balanced_accuracy": 0.7156111929307806,
+      "roc_auc": 0.8420908505154638,
+      "average_precision": 0.618376349212227,
+      "tn": 706,
+      "fp": 70,
+      "fn": 134,
+      "tp": 146
+    }
+  },
+  "inference_batch_size": 32,
+  "inference_repeats": 5,
+  "inference_median_seconds": {
+    "E01 baseline": 0.14586308100001588,
+    "Selected model": 0.14172611200001484
+  },
+  "versions": {
+    "tensorflow": "2.22.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "python": "3.13.18"
+  },
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "gpu_devices": [
+    "/physical_device:GPU:0"
+  ],
+  "test_evaluated": true,
+  "model_changed_after_test": false
+}

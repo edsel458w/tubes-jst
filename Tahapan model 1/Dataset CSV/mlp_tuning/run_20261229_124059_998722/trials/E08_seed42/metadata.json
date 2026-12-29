@@ -1,0 +1,46 @@
+{
+  "configuration": {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "rmsprop",
+    "loss": "scce",
+    "dropout": 0.2,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E08",
+    "factor": "factorial",
+    "description": "rmsprop / scce / dropout 0.2"
+  },
+  "threshold": 0.5,
+  "class_weight_applied": null,
+  "result": {
+    "id": "E08",
+    "factor": "factorial",
+    "description": "rmsprop / scce / dropout 0.2",
+    "seed": 42,
+    "n_parameters": 5090,
+    "epochs_run": 19,
+    "best_epoch": 9,
+    "training_seconds": 17.215149186999952,
+    "inference_seconds": 0.14738670000002685,
+    "validation_loss": 0.42361825704574585,
+    "pr_ap": 0.6206230517682292,
+    "accuracy": 0.803030303030303,
+    "precision": 0.6894736842105263,
+    "recall": 0.46785714285714286,
+    "f1": 0.5574468085106383,
+    "balanced_accuracy": 0.6959131075110456,
+    "roc_auc": 0.8405858799705449,
+    "average_precision": 0.6206230517682292,
+    "tn": 717,
+    "fp": 59,
+    "fn": 149,
+    "tp": 131,
+    "model_path": "trials/E08_seed42/model.keras"
+  }
+}

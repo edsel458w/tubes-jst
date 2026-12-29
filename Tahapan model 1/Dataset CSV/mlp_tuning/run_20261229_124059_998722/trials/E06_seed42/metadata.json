@@ -1,0 +1,46 @@
+{
+  "configuration": {
+    "hidden_units": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "optimizer": "rmsprop",
+    "loss": "bce",
+    "dropout": 0.2,
+    "l2": 0.0,
+    "class_weight": false,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "id": "E06",
+    "factor": "factorial",
+    "description": "rmsprop / bce / dropout 0.2"
+  },
+  "threshold": 0.5,
+  "class_weight_applied": null,
+  "result": {
+    "id": "E06",
+    "factor": "factorial",
+    "description": "rmsprop / bce / dropout 0.2",
+    "seed": 42,
+    "n_parameters": 5090,
+    "epochs_run": 18,
+    "best_epoch": 8,
+    "training_seconds": 16.348672284999964,
+    "inference_seconds": 0.21632414500004415,
+    "validation_loss": 0.42291128635406494,
+    "pr_ap": 0.6211837195200679,
+    "accuracy": 0.8020833333333334,
+    "precision": 0.6606334841628959,
+    "recall": 0.5214285714285715,
+    "f1": 0.5828343313373253,
+    "balanced_accuracy": 0.7123895434462445,
+    "roc_auc": 0.8416720360824743,
+    "average_precision": 0.6211837195200679,
+    "tn": 701,
+    "fp": 75,
+    "fn": 134,
+    "tp": 146,
+    "model_path": "trials/E06_seed42/model.keras"
+  }
+}
